@@ -52,10 +52,10 @@ export default function LeafletMap({ stops, buses, selectedStop, routePath }) {
             style={{ height: '100%', width: '100%', background: 'transparent' }}
             zoomControl={false} // We can add custom or just use scroll
         >
-            {/* Dark Mode CartoDB tiles for Sci-Fi look */}
+            {/* OpenStreetMap tiles (inverted to dark mode via globals.css) */}
             <TileLayer
                 attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-                url="https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png"
+                url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
             />
 
             {/* Route Line */}
